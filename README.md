@@ -87,7 +87,3 @@ POST /libros
   "casaEditorial": "Sudamericana"
 }
 ```
-
-
-
-
