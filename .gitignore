@@ -1,0 +1,11 @@
+# Carpetas generadas automáticamente
+node_modules/
+dist/
+
+# Archivos de logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+
+
